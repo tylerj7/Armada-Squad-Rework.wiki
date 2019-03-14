@@ -1,4 +1,4 @@
-# The Star Wars Armada: Squadron 2.0 project  
+# Star Wars Armada: Squadron 2.0 project  
 For many years, Star Wars fans have enjoyed the tabletop game Star Wars: Armada by Fantasy Flight Games.  It is a deeply 
 strategic game, with epic ship-to-ship combat and memorable ace fighters, Rebel and Empire alike.  
 
