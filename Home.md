@@ -1,2 +1,2 @@
-# Welcome to the Armada: Squadron Rework  
+# Welcome to the Armada: Squadron Rework project
 
