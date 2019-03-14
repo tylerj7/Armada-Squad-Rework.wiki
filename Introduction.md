@@ -1,5 +1,5 @@
 # The Armada Squadron Rework project  
-For many years, Star Wars fans have enjoyed the tabletop game Star Wars Armada, by Fantasy Flight Games.  It is a deeply tactical game, with epic ship-to-ship combat and memorable ace fighters, both Rebel and Empire.  
+For many years, Star Wars fans have enjoyed the tabletop game Star Wars: Armada by Fantasy Flight Games.  It is a deeply tactical game, with epic ship-to-ship combat and memorable ace fighters, both Rebel and Empire.  
 
 While the community around the game has never been large, they have always been passionate.  Always ready to buy the next expansion, and eager to experiment with the latest upgrades.  
 
