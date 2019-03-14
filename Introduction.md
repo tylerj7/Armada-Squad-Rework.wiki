@@ -13,9 +13,8 @@ But years have gone by, and while the game is in one of its better states, there
 
 Don't get me wrong.  I like squadrons.  Most fleets I play are squadron heavy.  But something just doesn't feel right about them.  A lot of what makes Armada great is the epic space battles, rolling of lots of dice, upgrading, and the ability to countering your enemy.  Squadrons are lacking in all of these aspects.  
 
-Squadrons also 
-
-
-
-
+Squadrons also cause other minor grievances:
+* They slow games down
+* They can be tedious
+* They are sometimes imprecise
 
