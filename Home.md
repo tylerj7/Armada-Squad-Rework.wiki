@@ -1,2 +1,2 @@
-# Welcome to the Armada: Squadron Rework project
+# The Starwars Armada, Squadron Rework project
 
