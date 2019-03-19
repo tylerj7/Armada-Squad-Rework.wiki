@@ -1,4 +1,4 @@
-# Star Wars Armada: Squadron 2.0 project  
+# Star Wars Armada: Squadron Rework Project  
 For many years, Star Wars fans have enjoyed the tabletop game Star Wars: Armada by Fantasy Flight Games.  It is a deeply 
 strategic game, with epic ship-to-ship combat and memorable ace fighters, Rebel and Empire alike.  
 
@@ -7,14 +7,25 @@ While the community around the game has never been large, they have always been 
 # The Problem
 We all love this game.  We want it to succeed; to grow.  I truly believe that FFG's came up with something wonderful the day they made Armada.  
 
-But years have gone by, and while the game is in one of its better states, there has always been a nagging feeling in the back of most players minds.  A sort of unspoken attitude about one aspect of the game.  One of aggravation, but acceptance.  Of resentment, but also reliance:  
+But years have gone by, and while the game is in one of its better states, there has always been a nagging feeling in the back of most players minds.  A sort of unspoken attitude about one aspect of the game; one of aggravation and resentment, but also acceptance and reliance:  
 
 **Squadrons**  
 
-Don't get me wrong.  I like squadrons.  Most fleets I play are squadron heavy.  But something just doesn't feel right about them.  A lot of what makes Armada great is the epic space battles, rolling of lots of dice, upgrading, and the ability to countering your enemy.  Squadrons are lacking in all of these aspects.  
+Don't get me wrong.  I like squadrons.  Most fleets I play are squadron heavy.  But something just doesn't feel right about them.  A lot of what makes Armada great is the epic space battles, rolling of lots of dice, upgrading, and the ability to countering your enemy.  Squadrons simply fail to live up to these expectations.   
 
 Squadrons also cause other minor grievances:
 * They slow games down
 * They can be tedious
-* They are sometimes imprecise
+* They are imprecise  
 
+I could go on, but what use is that?  Simple list the problems won't solve anything.
+
+# The Solution
+  
+When X-Wing 2.0 was released, the vast majority of Armada players worried that they would be next.  Armada has a small community and probably not survive a reboot.  Strongest argument against a 2.0 was simple; Armada is in a good place.  The balance was good, the meta was diverse, and most of the core mechanics had been tweaked until they were in a good place.  
+
+However, one aspect of a rework seemed to appeal to most; a squadron rework.  Ideas and theories bounced around the community.  But it was all hypothetical.  Well, not anymore.
+
+This project is a real attempt at reworking how squadrons work in Armada.  It's an attempt at condensing those ideas and theories from the community into something real.  With the slow release schedule that Armada seems to be on, the time is right for the community to take the reigns and make something that is great, even better.
+
+This is a community driven effort, because in the end, it's the community that will make or break this project.  And it's the community that this game truly belongs too.
