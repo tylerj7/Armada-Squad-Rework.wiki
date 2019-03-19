@@ -1,0 +1,4 @@
+# Introduction
+This project is ambitious.  Reworking what could be argued as 50% percent of a game is something that must been done cautiously.  If radical changes are made, there is a good chance this project will fail.  Therefore, the following is some core philosophies that changes/additions should keep in mind.  While not strict rules, these tenets should not be ignored/changed lightly.
+# Balance
+Balance is key in any competitive game, and therefore it should go without saying that it is extremely important.  But balance does not mean every card is equal.  It doesn't mean every card must be viable.  There are dead cards in Armada; squads, upgrades, and 
