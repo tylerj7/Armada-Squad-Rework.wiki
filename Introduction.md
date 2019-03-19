@@ -1,13 +1,12 @@
 # Star Wars Armada: Squadron Rework Project  
-For many years, Star Wars fans have enjoyed the tabletop game Star Wars: Armada by Fantasy Flight Games.  It is a deeply 
-strategic game, with epic ship-to-ship combat and memorable ace fighters, Rebel and Empire alike.  
+For many years, people all over the world have enjoyed the tabletop game Star Wars: Armada by Fantasy Flight Games.  It is a highly strategic game, with epic ship-to-ship combat and memorable ace fighters.  Every game brings a new and unique battlefield set in the iconic Star Wars universe.
 
 While the community around the game has never been large, they have always been passionate.  Always ready to buy the next expansion, and eager to experiment with the latest upgrades.  
 
 # The Problem
-We all love this game.  We want it to succeed; to grow.  I truly believe that FFG's came up with something wonderful the day they made Armada.  
+We all love this game.  We want it to succeed; to grow.  I truly believe that FFG came up with something wonderful the day they made Armada.  
 
-But years have gone by, and while the game is in one of its better states, there has always been a nagging feeling in the back of most players minds.  A sort of unspoken attitude about one aspect of the game; one of aggravation and resentment, but also acceptance and reliance:  
+But years have gone by, and while the game has never been better, there has always been a nagging feeling in the back of most players minds.  A sort of unspoken attitude about one aspect of the game; one of aggravation and resentment, but also acceptance and reliance:  
 
 **Squadrons**  
 
@@ -22,7 +21,7 @@ I could go on, but what use is that?  Simple list the problems won't solve anyth
 
 # The Solution
   
-When X-Wing 2.0 was released, the vast majority of Armada players worried that they would be next.  Armada has a small community and probably not survive a reboot.  Strongest argument against a 2.0 was simple; Armada is in a good place.  The balance was good, the meta was diverse, and most of the core mechanics had been tweaked until they were in a good place.  
+When X-Wing 2.0 was released, the vast majority of Armada players worried that they would be next.  Armada has a small community and probably would not survive a reboot.  Strongest argument against a 2.0 was simple; Armada is in a good place.  The balance was good, the meta was diverse, and most of the core mechanics had been tweaked until they were in a good place.  
 
 However, one aspect of a rework seemed to appeal to most; a squadron rework.  Ideas and theories bounced around the community.  But it was all hypothetical.  Well, not anymore.
 
