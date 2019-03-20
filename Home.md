@@ -21,7 +21,7 @@ I could go on, but what use is that?  Simple list the problems won't solve anyth
 
 # The Solution
   
-When X-Wing 2.0 was released, the vast majority of Armada players worried that they would be next.  Armada has a small community and probably would not survive a reboot.  Strongest argument against a 2.0 was simple; Armada is in a good place.  The balance was good, the meta was diverse, and most of the core mechanics had been tweaked until they were in a good place.  
+When X-Wing 2.0 was released, the vast majority of Armada players worried that they would be next.  Armada has a small community and probably would not survive a reboot.  One of the strongest argument against an Armada 2.0 was simple; the game is in a good place.  The balance was good, the meta was diverse, and most of the core mechanics had been tweaked until they were in a good place.  
 
 However, one aspect of a rework seemed to appeal to most; a squadron rework.  Ideas and theories bounced around the community.  But it was all hypothetical.  Well, not anymore.
 
