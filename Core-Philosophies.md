@@ -17,6 +17,7 @@ These are other, smaller guidelines to keep in mind.  Although brief, they are j
 
 * **Consistency/Expectations**: Don't make a rule/set an expectation, but then break it later.  This just causes confusion and "muddies the water"
 * **Board Representation**: Armada is great a representing what is happening right on the board.  Don't hind some arbitrary counter/rule that both players need to keep track off.  
+* **Use Base Cards/Plastic**:  Don't 
 
  
 
