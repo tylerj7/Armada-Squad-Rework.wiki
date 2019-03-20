@@ -13,10 +13,11 @@ Most players agree that changing the text on a card is a bad thing.  It undermin
 Therefore, great pain should be taken to avoid doing this.  The project strives to work within the lines that we have been given.  But, it is also understood that it will be impossible to avoid this entirely.
 
 # Miscellaneous
-These are other, smaller guidelines to keep in mind.  However, they are just as important:
+These are other, smaller guidelines to keep in mind.  Although brief, they are just as important.  And again, they are not rules, simple guidelines to try and shape changes.
 
-## Consistency/Expectation
-Don't make a rule/set an expectation, but then break it later.  This just causes confusion and "muddies the water"
+* **Consistency/Expectations**: Don't make a rule/set an expectation, but then break it later.  This just causes confusion and "muddies the water"
+* **Board Representation**: Armada is great a representing what is happening right on the board.  Don't hind some arbitrary counter/rule that both players need to keep track off.  
+
  
 
 
