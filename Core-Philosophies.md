@@ -14,7 +14,7 @@ Therefore, great pain should be taken to avoid doing this.  The project should s
 These are other, smaller guidelines to keep in mind.  Although brief, they are just as important:
 
 * **Consistency/Expectations**: Don't make a rule/set an expectation, but then break it later.  This just causes confusion and "muddies the water"
-* **Board Representation**: Armada is great a representing what is happening right on the board.  Don't hind some arbitrary counter/rule that both players need to keep track off.  
+* **Board Representation**: Armada is great a representing the game state directly on the board.  Don't hide some arbitrary counter/rule that both players need to keep track off.  
 
  
 
